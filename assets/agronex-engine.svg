@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
-  <title id="title">Agroznext Engine signal illustration</title><desc id="desc">A central AI engine connects soil, water, climate, market, and yield signals.</desc>
+  <title id="title">Agronetz Engine signal illustration</title><desc id="desc">A central AI engine connects soil, water, climate, market, and yield signals.</desc>
   <rect width="760" height="520" fill="#123b40"/>
   <g stroke="#8ee0ca" stroke-opacity=".15"><path d="M0 40H760M0 100H760M0 160H760M0 220H760M0 280H760M0 340H760M0 400H760M0 460H760"/><path d="M40 0V520M100 0V520M160 0V520M220 0V520M280 0V520M340 0V520M400 0V520M460 0V520M520 0V520M580 0V520M640 0V520M700 0V520"/></g>
   <g fill="none" stroke="#8ee0ca" stroke-width="2" stroke-opacity=".7"><path d="M160 124L348 234M594 122L411 234M169 395L349 292M590 397L411 292"/><circle cx="380" cy="263" r="178" stroke-opacity=".25"/><circle cx="380" cy="263" r="127" stroke-opacity=".3"/><circle cx="380" cy="263" r="76" stroke-opacity=".45"/></g>
